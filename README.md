@@ -1,4 +1,4 @@
-# CVE-YYYY-NNNNN: Session Fixation in ScadaBR (JSESSIONID Not Regenerated After Login)
+# CVE-2025-70973: Session Fixation in ScadaBR (JSESSIONID Not Regenerated After Login)
 
 ## Description
 
